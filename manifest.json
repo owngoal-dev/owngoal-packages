@@ -35,6 +35,13 @@
       ]
     },
     {
+      "repository": "https://github.com/owngoal-dev/igvt-font-maple-mono-cn",
+      "architectures": [
+        "iphoneos-arm64e",
+        "iphoneos-arm64"
+      ]
+    },
+    {
       "repository": "https://github.com/Lakr233/Irisin",
       "architectures": [
         "iphoneos-arm64e",
